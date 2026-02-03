@@ -1,0 +1,6 @@
+transaction_id,user_id,amount,currency,date
+1,42,19.99,USD,1-10-2026
+2,42,-5.00,USD,1-11-2026
+3,17,100.00,EUR,1-12-2026
+4,42,abc,USD,1-13-2026
+5,17,50.00,EUR,invalid_date
